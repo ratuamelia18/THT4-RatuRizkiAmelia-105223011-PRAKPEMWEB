@@ -1,0 +1,132 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    background-image: url(background1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #333;
+}
+
+.header {
+    background-color: rgba(243, 165, 177, 0.9);
+    text-align: center;
+    padding: 20px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 25px;
+    color: #2c2c2c;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #646265;
+}
+
+.profile {
+    text-align: center;
+    background-color: #ebc0eb;
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.foto-profil {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid #5086a4;
+    object-fit: cover;
+}
+
+.skills {
+    background-color: rgba(255, 255, 255, 0.8);
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.skills ul {
+    list-style-type: square;
+    text-align: left;
+}
+
+.skills li {
+    margin-bottom: 8px;
+}
+
+/* BAGIAN PROYEK */
+.projects {
+    background-color: #fbe7f4;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.project-card {
+    background-color: #fff;
+    border-radius: 15px;
+    display: inline-block;
+    width: 250px;
+    margin: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.btn-proyek {
+    margin-top: 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-proyek:hover {
+    background-color: #83b2e5;
+}
+
+.contact {
+    background-color: rgba(241, 196, 221, 0.85);
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.contact a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(255, 182, 193, 0.9);
+    margin-top: 30px;
+}
